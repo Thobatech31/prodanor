@@ -3,22 +3,26 @@ export default function Services() {
     {
       title: "Branding & Identity",
       description: "Logo design, brand guidelines, and visual strategy to set you apart.",
-      icon: "🎨"
+      icon: "🎨",
+      link: "/services#branding"
     },
     {
       title: "Printing Services",
       description: "High-quality offset and digital printing for all your business needs.",
-      icon: "🖨️"
+      icon: "🖨️",
+      link: "/services#printing"
     },
     {
       title: "Packaging Design",
       description: "Custom packaging that protects your product and enhances value.",
-      icon: "📦"
+      icon: "📦",
+      link: "/services#packaging"
     },
     {
       title: "Marketing Materials",
       description: "Flyers, banners, and promotional items that drive engagement.",
-      icon: "📢"
+      icon: "📢",
+      link: "/services#marketing"
     }
   ]
 
@@ -43,7 +47,7 @@ export default function Services() {
               </div>
               <h3 className="text-lg sm:text-xl font-bold mb-2 sm:mb-3 group-hover:text-red-600 transition-colors">{service.title}</h3>
               <p className="text-gray-400 text-xs sm:text-sm leading-relaxed mb-4 sm:mb-6">{service.description}</p>
-              <a className="inline-flex items-center text-[10px] sm:text-xs font-bold uppercase tracking-wider text-white hover:text-red-600 transition-colors" href="#contact">
+              <a className="inline-flex items-center text-[10px] sm:text-xs font-bold uppercase tracking-wider text-white hover:text-red-600 transition-colors" href={service.link}>
                 Learn More <span className="ml-1">→</span>
               </a>
             </div>
